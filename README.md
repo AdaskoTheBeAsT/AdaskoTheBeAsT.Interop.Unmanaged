@@ -1,5 +1,13 @@
 # AdaskoTheBeAsT.Interop.Unmanaged
 
+> [!WARNING]
+> **This repository is obsolete and no longer maintained.**
+>
+> All ongoing development has been consolidated into the unified monorepo:
+> **[https://github.com/AdaskoTheBeAsT/AdaskoTheBeAsT.Interop](https://github.com/AdaskoTheBeAsT/AdaskoTheBeAsT.Interop)**
+>
+> The `AdaskoTheBeAsT.Interop.Unmanaged` NuGet package (along with `AdaskoTheBeAsT.Interop.Unmanaged.Generators`) continues to be published under the same package ID, assembly name, and public namespace from `AdaskoTheBeAsT.Interop` starting with `6.0.0`. Please file all new issues, discussions, and pull requests there.
+
 > 🚀 Native libraries. Typed delegates. Explicit lifetimes. Less boilerplate.
 
 Load the right native library at runtime, call its exports, and keep callbacks
